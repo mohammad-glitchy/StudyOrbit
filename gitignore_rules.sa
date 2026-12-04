@@ -1,0 +1,6 @@
+// Suggested Git ignore patterns (documentation only; not an active .gitignore):
+// .quantum/
+// .qpm/
+// build/
+// dist/
+// *.log

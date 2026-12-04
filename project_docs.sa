@@ -1,0 +1,39 @@
+// STUDYORBIT
+// A workload-aware study planner written in the Quantum language (.sa).
+//
+// PURPOSE
+// StudyOrbit helps students decide what to study next by combining:
+// - Deadline pressure: tasks due sooner receive a higher urgency score.
+// - Difficulty: harder tasks receive additional priority.
+// - Estimated effort: longer tasks receive additional planning weight.
+//
+// It compares total estimated workload with available study time and reports
+// whether the plan looks manageable, tight, or overloaded.
+//
+// PROJECT FILES
+// src/main.sa          Application entry point
+// src/scoring.sa       Priority scoring and workload calculations
+// src/planner.sa       Task display and next-task selection
+// tests/scoring_test.sa Scoring tests
+// package_info.sa      Package metadata documented in .sa format
+// project_docs.sa      Project documentation in .sa format
+// license.sa          MIT license text in .sa format
+// gitignore_rules.sa   Suggested Git ignore patterns in .sa format
+//
+// RUN (if supported by the installed Quantum runtime)
+// quantum src/main.sa
+// quantum tests/scoring_test.sa
+//
+// PRIORITY MODEL
+// score = ((7 - clamped_days_left) * 10)
+//         + (difficulty * 8)
+//         + (estimated_hours * 3)
+//
+// The score is a transparent planning heuristic, not an AI prediction or a
+// judgement of a student's ability.
+//
+// QPM NOTE
+// This .sa-only repository intentionally has no quantum.json file.
+// The QPM publisher may reject it because package metadata is normally supplied
+// through a manifest. Use a .sa-only repository only if the Launchpad/QPM rules
+// explicitly allow metadata to be supplied this way.

@@ -1,0 +1,14 @@
+// StudyOrbit package metadata, represented as Quantum source comments.
+// Package name: studyorbit
+// Version: 1.0.0
+// Description: A workload-aware study planner that ranks tasks by deadline pressure,
+//              difficulty, and estimated effort.
+// Main entry point: src/main.sa
+// Author: Muhammad Bin Abdul Rehman
+// License: MIT
+// Start command: quantum src/main.sa
+// Test command: quantum tests/scoring_test.sa
+//
+// IMPORTANT: This file documents package metadata in .sa format.
+// It is NOT a QPM manifest. QPM may require a real quantum.json manifest
+// to recognize or publish this project as a package.

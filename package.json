@@ -1,0 +1,28 @@
+{
+  "name": "studyorbit-sa-only",
+  "version": "1.0.0",
+  "description": "Smart Study Workload Planner built with Quantum Language",
+  "main": "src/main.sa",
+  "scripts": {
+    "test": "qrun src/main.sa",
+    "start": "qrun src/main.sa"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammad-glitchy/StudyOrbit.git"
+  },
+  "keywords": [
+    "study",
+    "productivity",
+    "planner",
+    "education",
+    "quantum",
+    "workload-management"
+  ],
+  "author": "mohammad-glitchy",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mohammad-glitchy/StudyOrbit/issues"
+  },
+  "homepage": "https://github.com/mohammad-glitchy/StudyOrbit#readme"
+}
